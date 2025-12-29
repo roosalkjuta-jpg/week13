@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV</title>
+</head>
+<body>
+    <h1>CV</h1>
+
+    <p><strong>Nimi:</strong> <span id="nimi"></span></p>
+    <p><strong>Perekonnanimi:</strong> <span id="perekonnanimi"></span></p>
+    <p><strong>Vanus:</strong> <span id="vanus"></span></p>
+    <p><strong>Kontakt e-post:</strong> <span id="kontakt_epost"></span></p>
+
+    <script>
+            async function laeCV() {
+                const response = await fetch('profile.json');
+                const data = await response.json();
+        
+                document.getElementById('nimi').textContent = data.nimi;
+                document.getElementById('perekonnanimi').textContent = data.perekonnanimi;
+                document.getElementById('vanus').textContent = data.vanus;
+                document.getElementById('kontakt_epost').textContent = data.kontakt_epost;
+
+            }
+
+            laeCV();
+            </script>
+            
+
+    
+    
+    
+</body>
+</html>

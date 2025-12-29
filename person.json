@@ -1,0 +1,9 @@
+{
+    "fName": "John",
+    "lName": "Doe",
+    "age": 25,
+    "skills": ["JavaScript",
+    "React",
+    "Node.js"
+]
+}
